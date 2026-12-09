@@ -20,6 +20,12 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <!--
+      Microsoft.Extensions.* 11.0.0 only declares support for net10.0+ and emits a
+      build-time notice on net8.0/net9.0. CI builds and tests pass on both, so this
+      is noise, not a real incompatibility.
+    -->
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
   </PropertyGroup>
 
   <!--
