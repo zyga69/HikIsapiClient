@@ -19,8 +19,8 @@
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.14" />
     <PackageVersion Include="RestSharp" Version="114.1.0" />
-    <PackageVersion Include="Serilog" Version="4.4.0" />
-    <PackageVersion Include="Zyga.SeriRestClient" Version="0.2.1" />
+    <PackageVersion Include="Serilog" Version="4.4.2" />
+    <PackageVersion Include="Zyga.SeriRestClient" Version="0.2.2" />
   </ItemGroup>
 
   <!-- Console sample only. -->
